@@ -1,0 +1,6 @@
+
+dotnet ef dbcontext scaffold "Data Source=Microservice.db" Microsoft.EntityFrameworkCore.Sqlite --table Sensor --table SensorReading --output-dir AutoGenModels --namespace Microservice.EntityModels.AutoGen --data-annotations --context MicroserviceDb
+
+
+sqlite3 Microservice.db -init Microservice4SQLite.sql
+dotnet ef dbcontext scaffold "Data Source=../Microservice.db" Microsoft.EntityFrameworkCore.Sqlite --namespace Microservice.EntityModels --data-annotations

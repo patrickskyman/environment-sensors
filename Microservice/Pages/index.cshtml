@@ -1,0 +1,42 @@
+@page
+@functions
+{
+  public string? DayName { get; set; }
+
+  public void OnGet()
+  {
+    ViewData["Title"] = "Monitoring Station Microservice";
+    DayName = DateTime.Now.ToString("dddd");
+  }
+}
+<div class="jumbotron">
+  <h1 class="display-3">Welcome to @ViewData["Title"]</h1>
+  <p class="lead">This environment monitoring station microservice is responsible for collecting data from different IoT sensors.</p>
+  <hr />
+  <p>It's @DayName!</p>
+  <p>
+    <a class="btn btn-primary" href="temperature">
+      Edit Temperature
+    </a>
+  </p>
+  <p>
+    <a class="btn btn-primary" href="rainfall">
+      Edit Rainfall
+    </a>
+  </p>
+  <p>
+    <a class="btn btn-primary" href="humidity">
+      Edit Humidity
+    </a>
+  </p>
+  <p>
+    <a class="btn btn-primary" href="air-pollution">
+      Edit Air Pollution
+    </a>
+  </p>
+  <p>
+    <a class="btn btn-primary" href="c02-emissions">
+      Edit C02 emmissions
+    </a>
+  </p>
+</div>
